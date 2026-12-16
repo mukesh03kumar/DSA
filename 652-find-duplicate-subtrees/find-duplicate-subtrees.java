@@ -21,7 +21,7 @@ class Solution {
 
         String left = helper(root.left, map, ans);
         String right = helper(root.right, map, ans);
-        String curr = root.val + "," + left + right;
+        String curr = root.val + "," + left + "," + right;
 
         if(map.containsKey(curr) == false){
             map.put(curr, 1);
