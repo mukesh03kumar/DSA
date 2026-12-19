@@ -18,7 +18,7 @@ class Solution {
     int count = 0;
 
     public void inorder(TreeNode root, int k){
-        if(root == null){
+        if(root == null || ans != 0){
             return;
         }
 
